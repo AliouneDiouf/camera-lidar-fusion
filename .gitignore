@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+/kitti/
+/sample/
+/_to_delete/
+*.pt
+*.npz
+/*.mp4
+/*.png
